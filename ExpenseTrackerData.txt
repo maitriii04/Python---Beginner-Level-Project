@@ -1,0 +1,3 @@
+Milk,30
+Milk,30
+wafer,10
